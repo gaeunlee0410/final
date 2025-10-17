@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: 'tangier','diphylleia', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #121212;
+  color: #f0f0f0;
+  overflow-x: hidden;
+ cursor: url('/images/jellycursor.png') 16 16, auto;
+}
+
+#jellyfish-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  font-size: 38px;        /* 크기 조절 */
+  color: white;           /* 흰색 */
+  z-index: 9999;
+  mix-blend-mode: difference; /* 어두운 배경에 빛나게 */
+  transition: transform 0.07s;
+  user-select: none;
+}
+
+h1 {
+  font-family: 'p22-zaner-pro-four', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+h2 {
+  font-family: 'diphylleia', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+    code {
+      font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+    }
+    
+    a {
+      color: #0000ff;
+      text-decoration: none;
+    }
